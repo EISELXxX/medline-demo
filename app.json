@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "MEDLINE",
+    "slug": "medline-demo",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "medline",
+    "userInterfaceStyle": "light",
+    "plugins": ["expo-router"],
+    "web": { "bundler": "metro", "output": "single", "favicon": "./assets/icon.png" },
+    "icon": "./assets/icon.png",
+    "ios": { "supportsTablet": true },
+    "android": { "softwareKeyboardLayoutMode": "resize" }
+  }
+}
