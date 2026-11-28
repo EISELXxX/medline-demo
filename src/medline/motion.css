@@ -1,0 +1,28 @@
+[data-medline-press]:active:not([aria-disabled='true']):not(:disabled) {
+  opacity: 0.84;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  [data-medline-press] {
+    transition: opacity 110ms ease-out;
+  }
+
+  [data-medline-reveal='screen'],
+  [data-medline-reveal='content'] {
+    animation: medline-fade 170ms ease-out;
+  }
+
+  [data-medline-reveal='message'] {
+    animation: medline-message 170ms ease-out;
+  }
+}
+
+@keyframes medline-fade {
+  from { opacity: 0.88; }
+  to { opacity: 1; }
+}
+
+@keyframes medline-message {
+  from { opacity: 0.88; transform: translateY(3px); }
+  to { opacity: 1; transform: translateY(0); }
+}

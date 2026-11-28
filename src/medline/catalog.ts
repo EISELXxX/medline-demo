@@ -27,11 +27,14 @@ export const doctors: Doctor[] = [
   { id: 'nurlan', name: 'Нурлан Айдаров', specialtyId: 'neurology', specialty: 'Невролог', price: 7500, experience: 11, description: 'Проводит консультации по вопросам здоровья нервной системы.' },
   { id: 'bekzat', name: 'Бекзат Омаров', specialtyId: 'therapy', specialty: 'Терапевт', price: 6500, experience: 7, description: 'Проводит первичный разбор обращений и консультирует по общим вопросам здоровья.' },
   { id: 'aliya', name: 'Алия Касымова', specialtyId: 'therapy', specialty: 'Терапевт', price: 7000, experience: 10, description: 'Консультирует взрослых и помогает подготовиться к очному приёму.' },
+  { id: 'madi', name: 'Мади Сарсенов', specialtyId: 'dentistry', specialty: 'Стоматолог', price: 7500, experience: 8, description: 'Обсуждает вопросы ухода за зубами и подготовки к визиту в стоматологию.' },
+  { id: 'aigerim', name: 'Айгерим Оспанова', specialtyId: 'pediatrics', specialty: 'Педиатр', price: 7000, experience: 11, description: 'Консультирует родителей по общим вопросам здоровья и развития детей.' },
+  { id: 'ruslan', name: 'Руслан Тулеев', specialtyId: 'ophthalmology', specialty: 'Офтальмолог', price: 8000, experience: 9, description: 'Консультирует по вопросам зрения и помогает подготовиться к очной проверке.' },
 ];
 
 export const clinic = 'Клиника «Медлайн»';
 export const getDoctor = (id: string) => doctors.find((doctor) => doctor.id === id);
-export const priceLabel = (price: number) => price.toLocaleString('ru-KZ') + ' ₸';
+export const priceLabel = (price: number) => price.toLocaleString('ru-KZ').replace(/\s+/g, '\u00a0') + '\u00a0₸';
 
 export function findDoctors(specialty: string, query: string) {
   const name = query.trim().toLocaleLowerCase('ru');

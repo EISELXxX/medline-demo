@@ -9,7 +9,7 @@ const html = (await readFile(index, 'utf8'))
   .replace('shrink-to-fit=no', 'interactive-widget=resizes-content');
 await writeFile(index, html);
 
-const routes = ['doctors', 'appointments', 'chats'];
+const routes = ['doctors', 'appointments', 'chats', 'access', 'settings', 'notifications'];
 for (const { id } of doctors) {
   routes.push('doctor/' + id, 'payment/' + id, 'chat/' + id);
 }

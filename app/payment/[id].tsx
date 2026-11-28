@@ -1,1 +1,1 @@
-export { PaymentScreen as default } from '../../src/medline/consultation';
+export { PaymentScreen as default } from '../../src/medline/payment';
